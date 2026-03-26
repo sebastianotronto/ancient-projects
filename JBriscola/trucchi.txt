@@ -1,0 +1,18 @@
+Tutti i trucchi vanno inseriti (dal menu file->trucchi) senza virgolette e con gli spazi. Il programma non distingue tra lettere maiuscole e minuscole.
+
+"Kill Devil Hill" - La CPU gioca a carte scoperte
+
+"Darkside of Aquarius" - Scambia le proprie carte con quelle della CPU
+
+"Change of Heart" - Cambia il seme di briscola con uno a caso, senza dire quale. L'ultima carta non cambia. È possibile comunque capire qual'è la briscola dal menu ?->Briscola
+
+"Tears of The Dragon" - Asso Tre e Re di Briscola tutti in mano (anche in caso di doppioni).
+
+"Navigate The Seas of The Sun" - Tre assi di briscola in mano
+
+"Omega" - Fa finire la partita al prossimo piglio
+
+P.S.: Sì, sono tutti titoli di canzoni di Bruce Dickinson.
+P.P.S.: Se c'è qualche trucco che vi picerebbe avere, chiedete pure, e vedrò di implementarlo nella prossima versione :)
+
+per contattarmi: <i>sebastiano@luganega.org</i>

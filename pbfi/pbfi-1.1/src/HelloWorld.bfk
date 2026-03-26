@@ -1,0 +1,20 @@
+Questo è un esempio Hello World in BrainFuck (fonte: wikipedia)
+notare che tutti i caratteri diversi dagli 8 comandi sono considerati un commento
+
+++++++++++
+[
+   >+++++++>++++++++++>+++>+<<<<-
+]
+>++. Loop iniziale (dopo viene stampata una H)
+>+. e
++++++++. l
+. l
++++. o
+>++.
+<<+++++++++++++++.
+>.
++++.
+------.
+--------.
+>+.
+>.

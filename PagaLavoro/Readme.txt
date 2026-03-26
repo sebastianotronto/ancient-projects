@@ -1,0 +1,2 @@
+Il vostro capo vi fa sgobbare e vi obbliga anche a farvi i conti della paga? se lavorate part-time potete usare questo comodo programma che calcolerà per voi quanti soldi vi spettano!
+Se usate windows aprite il file PagaLavoro.BAT, se usate linux PagaLavoro.sh
